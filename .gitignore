@@ -1,0 +1,51 @@
+.venv/
+__pycache__/
+*.pyc
+
+.env
+
+workspace/*
+!workspace/.gitkeep
+
+logs/*
+!logs/.gitkeep
+
+.streamlit/
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+.aws/
+.kube/
+secrets/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs and Generated Files
+logs/
+generated/
+*.log
+*.bak
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
